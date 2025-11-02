@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Loops and Conditionals Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    pre { background-color: #f4f4f4; padding: 10px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+<h2>[A] While and For Loop Example</h2>
+<pre id="loops"></pre>
+
+<h2>[B] Conditional Statements and Functions Example</h2>
+<pre id="conditions"></pre>
+
+<script>
+/* -------------------------------
+   [A] Demonstrating Loops
+--------------------------------*/
+// FOR LOOP: Print numbers 1 to 5
+let forResult = "For Loop Output:\n";
+for (let i = 1; i <= 5; i++) {
+  forResult += "Number: " + i + "\n";
+}
+
+// WHILE LOOP: Print numbers 6 to 10
+let count = 6;
+let whileResult = "\nWhile Loop Output:\n";
+while (count <= 10) {
+  whileResult += "Number: " + count + "\n";
+  count++;
+}
+
+// Display output
+document.getElementById("loops").textContent = forResult + whileResult;
+
+
+/* -------------------------------
+   [B] Demonstrating Conditional Statements and Functions
+--------------------------------*/
+
+// Function to check if a number is positive, negative, or zero
+function checkNumber(num) {
+  if (num > 0) {
+    return num + " is Positive";
+  } else if (num < 0) {
+    return num + " is Negative";
+  } else {
+    return num + " is Zero";
+  }
+}
+
+// Function to determine if a person is eligible to vote
+function canVote(age) {
+  if (age >= 18) {
+    return "Age " + age + ": Eligible to vote.";
+  } else {
+    return "Age " + age + ": Not eligible to vote.";
+  }
+}
+
+// Test both functions
+let condResult = "";
+condResult += checkNumber(5) + "\n";
+condResult += checkNumber(-2) + "\n";
+condResult += checkNumber(0) + "\n\n";
+
+condResult += canVote(20) + "\n";
+condResult += canVote(16) + "\n";
+
+// Display output
+document.getElementById("conditions").textContent = condResult;
+</script>
+
+</body>
+</html>
